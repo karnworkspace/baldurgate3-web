@@ -1,0 +1,44 @@
+/* อ่านง่ายบนมือถือ */
+:root {
+  --vp-font-family-base: 'Sarabun', 'Noto Sans Thai', -apple-system, system-ui, sans-serif;
+}
+
+.vp-doc {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* checkbox ใน checklist กดง่ายขึ้น */
+.vp-doc input[type='checkbox'] {
+  width: 1.15em;
+  height: 1.15em;
+  margin-right: 0.5em;
+  accent-color: var(--vp-c-brand-1);
+}
+
+.vp-doc ul.contains-task-list li {
+  padding: 0.15em 0;
+  list-style: none;
+}
+
+.vp-doc ul.contains-task-list {
+  padding-left: 0.5em;
+}
+
+/* กล่องสรุปเร็ว (custom container tip) เด่นขึ้น */
+.vp-doc .custom-block.tip {
+  border-left-width: 4px;
+}
+
+/* ตารางเลื่อนแนวนอนได้บนจอเล็ก */
+.vp-doc table {
+  display: block;
+  overflow-x: auto;
+}
+
+/* ลิงก์การ์ดบนหน้าแรกกดง่าย */
+@media (max-width: 640px) {
+  .vp-doc h2 {
+    margin-top: 32px;
+  }
+}
